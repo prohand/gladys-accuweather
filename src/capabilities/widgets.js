@@ -23,6 +23,7 @@ import { isConfigured } from '../config.js';
 import { refreshMessage } from './actions.js';
 import { localize, pick } from '../i18n.js';
 import { firstWetHour } from './triggers.js';
+import { dateFormatter } from '../dateFormatter.js';
 
 const logger = createLogger({ name: 'widgets' });
 
@@ -120,7 +121,7 @@ export function dayName(value, language) {
     return '';
   }
   try {
-    return new Intl.DateTimeFormat(language, {
+    return dateFormatter(language, {
       weekday: 'short',
       day: 'numeric',
       month: 'short',
