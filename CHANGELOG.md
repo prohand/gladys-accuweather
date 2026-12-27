@@ -9,6 +9,8 @@ section under the version it ships, and the section becomes the notes of the Git
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-27
+
 ### Fixed
 
 - Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
@@ -79,7 +81,8 @@ section under the version it ships, and the section becomes the notes of the Git
 - `SECURITY.md`, `CLAUDE.md`, CI (Node 22 and 24, store checks, Docker build), Release, Build and
   GitHub releases workflows, Dependabot.
 
-[Unreleased]: https://github.com/prohand/gladys-accuweather/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/prohand/gladys-accuweather/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/prohand/gladys-accuweather/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/prohand/gladys-accuweather/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/prohand/gladys-accuweather/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/prohand/gladys-accuweather/compare/v0.1.2...v0.1.3

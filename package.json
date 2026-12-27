@@ -1,6 +1,6 @@
 {
   "name": "gladys-accuweather",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "private": true,
   "description": "Gladys Assistant external integration for AccuWeather: weather provider, scene triggers, scene actions and dashboard widgets.",
   "type": "module",
