@@ -9,6 +9,10 @@ section under the version it ships, and the section becomes the notes of the Git
 
 ## [Unreleased]
 
+### Fixed
+
+- Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
+
 ## [0.1.5] - 2026-12-22
 
 - Maintenance release, no functional change.
